@@ -1,0 +1,26 @@
+[
+  {
+    "sport": "Cricket",
+    "fact": "The first official Test cricket match was played in 1877 between Australia and England."
+  },
+  {
+    "sport": "Football",
+    "fact": "The FIFA World Cup was first held in Uruguay in 1930."
+  },
+  {
+    "sport": "Basketball",
+    "fact": "The NBA was founded in 1946."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "India won its first Thomas Cup title in 2022."
+  },
+  {
+    "sport": "Tennis",
+    "fact": "Wimbledon is the oldest tennis tournament in the world."
+  },
+  {
+    "sport": "Hockey",
+    "fact": "India has won eight Olympic gold medals in men's field hockey."
+  }
+]
